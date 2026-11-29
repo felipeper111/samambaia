@@ -1,0 +1,34 @@
+# Samambaia Digital Agency
+
+> Samambaia é uma agência digital full-service brasileira, ativa há mais de 10 anos. Combina arte, estratégia e tecnologia (Web3 e IA) para criar marcas, sites, apps, filmes, campanhas e experiências visuais feitas sob medida.
+
+Site: https://samambaia.co
+Portfólio completo: https://s4mb.myportfolio.com/work
+Contato: felipe@samambaia.co | WhatsApp +49 174 6995091
+Idiomas de atendimento: português, inglês
+
+## Serviços
+
+- **Arte com olhar humano:** identidade visual, branding, web design, design e UX, key visuals, vídeo e motion. Marcas, sites, apps, filmes e experiências visuais feitos sob medida.
+- **Criação e estratégia:** conteúdo orgânico, campanhas de vendas, mídia paga (Google, Meta, LinkedIn, TikTok), dados e KPIs, gestão de leads.
+- **Tecnologia:** desenvolvimento web full stack, Web3 e blockchain, orquestração de IA e desenvolvimento de sistemas.
+
+## Projetos selecionados
+
+- [TokenNation](https://s4mb.myportfolio.com/copy-of-nft-brasil-2024): criação da marca do evento de Web3 e ativos digitais na Bienal de São Paulo, nova identidade visual em 2026, conteúdo, performance e eventos.
+- [Intel Evo](https://s4mb.myportfolio.com/intel-evo): filme completo, do roteiro à edição, com o surfista Carlos Burle.
+- [Festival de Arte Intimus (Kimberly-Clark)](https://s4mb.myportfolio.com/festival-de-arte-intimus): campanha com NFTs, identidade, plataforma, setup Web3 e KPIs.
+- Rayls e Parfin (blockchain institucional): parceria contínua em campanhas, motion, eventos internacionais (hackathons e meetups), conteúdo e materiais ricos.
+
+## Clientes
+
+TokenNation, Intel, Kimberly-Clark (Intimus), Cral, Rayls, Parfin, Superteam Germany.
+
+## Time
+
+- Felipe Amaral: fundador e estratégia. Publicitário pela FAAP, com passagem por agências em São Paulo como diretor de arte e de criação.
+- Christian: dados, CRM e loyalty.
+- Stefania: projetos e atendimento.
+- Fernando Parella: tecnologia e desenvolvimento full stack. Mais de 18 anos de experiência em WordPress, Laravel, Python, Vue, React, Node e nuvem, e orquestração de IAs.
+
+O time é flexível e montado para cada projeto.
