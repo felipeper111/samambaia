@@ -209,7 +209,10 @@ p{margin:0}
 .pillars span{font-size:15px;font-weight:300;color:var(--on-dark-dim)}
 @media (max-width:720px){
   .hero-foot{grid-template-columns:1fr}
-  .badge{width:104px;height:104px;justify-self:end;margin-top:-8px}
+  /* mobile: badge sits top right of the hero, title gets bigger */
+  .badge{position:absolute;top:0;right:var(--gutter-r);width:96px;height:96px;margin:0}
+  .hero .eyebrow{padding-right:112px}
+  .hero h1{margin-top:44px;font-size:clamp(54px,16.4vw,96px)}
   .pillars{grid-template-columns:1fr}
   .pillars div{padding:16px 0}
   .pillars div + div{border-left:0;border-top:1px solid var(--line-dark)}
@@ -471,7 +474,7 @@ body.lock{overflow:hidden}
 <section class="hero" id="topo" data-tone="dark">
   <div class="hero-media" aria-hidden="true"><div class="hero-zoom"><div class="layer base"></div><div class="layer g g2"></div><div class="layer g g1"></div><span class="streak"></span><span class="streak"></span><span class="streak"></span></div></div>
   <div class="wrap">
-    <p class="eyebrow mono">Agência digital full-service · 10 anos</p>
+    <p class="eyebrow mono">Agência digital full&#8209;service · 10 anos</p>
     <h1 aria-label="We create with heart">
       <span class="line" aria-hidden="true"><span class="w" style="animation-delay:.05s">We</span> <span class="w" style="animation-delay:.14s">create</span></span>
       <span class="line" aria-hidden="true"><span class="w" style="animation-delay:.23s">with</span> <span class="w" style="animation-delay:.32s">he<span class="art">art</span></span></span>
@@ -489,7 +492,7 @@ body.lock{overflow:hidden}
         </div>
       </div>
       <div class="badge" aria-hidden="true">
-        <svg viewBox="0 0 132 132"><defs><path id="circ" d="M66,66 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text textLength="322" lengthAdjust="spacing"><textPath href="#circ">creative minds · digital era · samambaia ·</textPath></text></svg>
+        <svg viewBox="0 0 132 132"><defs><path id="circ" d="M66,66 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text textLength="326" lengthAdjust="spacing"><textPath href="#circ">creative minds · digital era · samambaia ·&#160;</textPath></text></svg>
         <div class="core"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 18 18 4M7 4h11v11"/></svg></div>
       </div>
     </div>
